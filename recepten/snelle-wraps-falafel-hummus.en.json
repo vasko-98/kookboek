@@ -1,0 +1,72 @@
+{
+  "titel": "Quick falafel and hummus wraps",
+  "keuken": "Middle Eastern",
+  "ingredienten": [
+    {
+      "groep": "Filling",
+      "items": [
+        {
+          "n": "carrots, cut into thin slices of approx. 3 mm"
+        },
+        {
+          "n": "red pepper, cut into strips"
+        },
+        {
+          "n": "falafel (ready-made)"
+        },
+        {
+          "n": "olive oil",
+          "p": "oil"
+        },
+        {
+          "n": "lemon juice"
+        }
+      ]
+    },
+    {
+      "groep": "Spice mix",
+      "items": [
+        {
+          "n": "ground cumin"
+        },
+        {
+          "n": "paprika"
+        },
+        {
+          "n": "garlic powder"
+        }
+      ]
+    },
+    {
+      "groep": "Wraps",
+      "items": [
+        {
+          "n": "tortilla wraps"
+        },
+        {
+          "n": "hummus"
+        }
+      ]
+    },
+    {
+      "groep": "Other",
+      "items": [
+        {
+          "n": "salt and pepper"
+        }
+      ]
+    }
+  ],
+  "stappen": [
+    "Fry the carrots in the oil for 5 min over medium-high heat with the lid on. Stir now and then.",
+    "Add the pepper and fry for 4 min without the lid.",
+    "Add the falafel and fry for another 6–8 min. Turn regularly.",
+    "Sprinkle over the spice mix and some salt and pepper and fry for 1 min. Take off the heat and stir in the lemon juice.",
+    "Spread the wraps with hummus and top with the vegetables and falafel. Flatten the falafel slightly and roll up."
+  ],
+  "tips": [
+    "Slice the carrots really thin, or they will still be hard when the rest is done.",
+    "Add the spices only at the end, or they will burn.",
+    "For extra freshness and crunch, add a handful of rocket or some cucumber."
+  ]
+}

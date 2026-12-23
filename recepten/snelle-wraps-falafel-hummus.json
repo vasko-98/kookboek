@@ -1,0 +1,122 @@
+{
+  "id": "snelle-wraps-falafel-hummus",
+  "titel": "Snelle wraps met falafel en hummus",
+  "tijd": "15-30",
+  "personen": 2,
+  "moeite": "weinig werk",
+  "werk": {
+    "snijwerk": "weinig",
+    "pan": "gemiddeld",
+    "afwas": "weinig"
+  },
+  "favoriet": false,
+  "keuken": "Midden-Oosters",
+  "maaltijd": [
+    "lunch",
+    "diner"
+  ],
+  "dieet": "vega",
+  "bereiding": "één pan",
+  "kleur": "lila",
+  "ingredienten": [
+    {
+      "groep": "Vulling",
+      "items": [
+        {
+          "q": 150,
+          "u": "g",
+          "n": "wortel (bospeen of winterpeen), dunne plakjes van ca. 3 mm",
+          "s": "groente & fruit"
+        },
+        {
+          "q": 1,
+          "u": null,
+          "n": "rode paprika, repen",
+          "s": "groente & fruit"
+        },
+        {
+          "q": 200,
+          "u": "g",
+          "n": "falafel (kant-en-klaar)",
+          "s": "vlees, vis & vega"
+        },
+        {
+          "q": 2,
+          "u": "el",
+          "n": "olijfolie",
+          "s": "sauzen & olie",
+          "p": "olie"
+        },
+        {
+          "q": 1,
+          "u": "el",
+          "n": "citroensap",
+          "s": "sauzen & olie"
+        }
+      ]
+    },
+    {
+      "groep": "Kruidenmix",
+      "items": [
+        {
+          "q": 1,
+          "u": "tl",
+          "n": "komijn",
+          "s": "kruiden & specerijen"
+        },
+        {
+          "q": 1,
+          "u": "tl",
+          "n": "paprikapoeder",
+          "s": "kruiden & specerijen"
+        },
+        {
+          "q": 0.5,
+          "u": "tl",
+          "n": "knoflookpoeder",
+          "s": "kruiden & specerijen"
+        }
+      ]
+    },
+    {
+      "groep": "Wraps",
+      "items": [
+        {
+          "q": 4,
+          "u": null,
+          "n": "tortilla wraps",
+          "s": "brood & deeg"
+        },
+        {
+          "q": 150,
+          "u": "g",
+          "n": "hummus",
+          "s": "conserven & potten"
+        }
+      ]
+    },
+    {
+      "groep": "Overig",
+      "items": [
+        {
+          "q": null,
+          "u": null,
+          "n": "zout en peper",
+          "s": "kruiden & specerijen"
+        }
+      ]
+    }
+  ],
+  "stappen": [
+    "Bak de wortel 5 min in de olie op middelhoog vuur, met het deksel erop. Schep af en toe om.",
+    "Voeg de paprika toe en bak 4 min zonder deksel.",
+    "Voeg de falafel toe en bak 6–8 min mee. Keer regelmatig.",
+    "Strooi de kruidenmix en wat zout en peper erover en bak 1 min mee. Haal van het vuur en roer het citroensap erdoor.",
+    "Besmeer de wraps met hummus en beleg met groenten en falafel. Druk de falafel iets plat en rol dicht."
+  ],
+  "tips": [
+    "Snijd de wortel echt dun, anders is hij nog hard als de rest klaar is.",
+    "Voeg de kruiden pas op het eind toe, anders verbranden ze.",
+    "Extra fris en knapperig: een handje rucola of wat komkommer erbij."
+  ]
+}
