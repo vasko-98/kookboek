@@ -145,6 +145,12 @@
           "u": null,
           "n": "komkommer, reepjes",
           "s": "groente & fruit"
+        },
+        {
+          "q": 75,
+          "u": "g",
+          "n": "feta, verkruimeld",
+          "s": "zuivel & eieren"
         }
       ]
     },
@@ -152,7 +158,7 @@
       "groep": "Overig",
       "items": [
         {
-          "q": 0.5,
+          "q": 0.25,
           "u": "tl",
           "n": "zout",
           "s": "kruiden & specerijen"
@@ -169,11 +175,11 @@
   ],
   "stappen": [
     "Verwarm de oven voor op 200 °C (hete lucht).",
-    "Meng wortel, paprika en ui met de olie, kruidenmix en {½ tl} zout. Spreid uit op een bakplaat en rooster 10 min.",
+    "Meng wortel, paprika en ui met de olie, kruidenmix en {¼ tl} zout. Spreid uit op een bakplaat en rooster 10 min.",
     "Schep de groenten om, leg de falafel erbij en rooster nog 15 min.",
     "Roer intussen yoghurt, citroensap en knoflook tot een saus en breng op smaak met zout en peper.",
     "Leg de wraps de laatste minuut in de oven.",
-    "Besmeer de wraps met hummus en beleg met komkommer, groenten en falafel. Druk de falafel iets plat, lepel de saus erover en rol dicht."
+    "Besmeer de wraps met hummus en beleg met komkommer, groenten en falafel. Druk de falafel iets plat, strooi de feta erover, lepel de saus erop en rol dicht."
   ],
   "tips": [
     "Snijd de wortel dunner dan de paprika, want wortel heeft langer nodig.",
