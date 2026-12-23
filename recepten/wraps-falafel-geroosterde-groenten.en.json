@@ -1,0 +1,112 @@
+{
+  "titel": "Falafel wraps with roasted vegetables",
+  "keuken": "Middle Eastern",
+  "ingredienten": [
+    {
+      "groep": "Roasted vegetables",
+      "items": [
+        {
+          "n": "carrots, cut into thin strips"
+        },
+        {
+          "n": "red pepper, cut into strips"
+        },
+        {
+          "n": "red onion, cut into wedges"
+        },
+        {
+          "n": "olive oil",
+          "p": "oil"
+        }
+      ]
+    },
+    {
+      "groep": "Spice mix",
+      "items": [
+        {
+          "n": "ground cumin"
+        },
+        {
+          "n": "paprika"
+        },
+        {
+          "n": "ground coriander"
+        },
+        {
+          "n": "garlic powder"
+        },
+        {
+          "n": "ground cinnamon"
+        },
+        {
+          "n": "pinch of chilli flakes",
+          "p": "chilli flakes"
+        }
+      ]
+    },
+    {
+      "groep": "Falafel",
+      "items": [
+        {
+          "n": "falafel (ready-made, approx. 10 pieces)"
+        }
+      ]
+    },
+    {
+      "groep": "Yoghurt sauce",
+      "items": [
+        {
+          "n": "Greek yoghurt"
+        },
+        {
+          "n": "lemon juice"
+        },
+        {
+          "n": "garlic, grated"
+        }
+      ]
+    },
+    {
+      "groep": "Wraps",
+      "items": [
+        {
+          "n": "tortilla wraps"
+        },
+        {
+          "n": "hummus"
+        },
+        {
+          "n": "cucumber, cut into thin strips"
+        },
+        {
+          "n": "rocket"
+        }
+      ]
+    },
+    {
+      "groep": "Other",
+      "items": [
+        {
+          "n": "salt"
+        },
+        {
+          "n": "pepper and extra salt",
+          "p": "pepper"
+        }
+      ]
+    }
+  ],
+  "stappen": [
+    "Preheat the oven to 200 °C (fan).",
+    "Toss the carrots, pepper and onion with the oil, spice mix and {½ tsp} salt. Spread out on a baking tray and roast for 10 min.",
+    "Turn the vegetables, add the falafel to the tray and roast for another 15 min.",
+    "Meanwhile, stir the yoghurt, lemon juice and garlic into a sauce and season with salt and pepper.",
+    "Put the wraps in the oven for the last minute.",
+    "Spread the wraps with hummus and top with rocket, cucumber, vegetables and falafel. Flatten the falafel slightly, spoon over the sauce and roll up."
+  ],
+  "tips": [
+    "Cut the carrots thinner than the pepper, as carrots take longer to cook.",
+    "Don't pile up the vegetables, or they will steam instead of roast.",
+    "Leftover vegetables and falafel keep for 2 days in the fridge."
+  ]
+}

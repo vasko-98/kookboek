@@ -1,0 +1,189 @@
+{
+  "id": "wraps-falafel-geroosterde-groenten",
+  "titel": "Wraps met falafel en geroosterde groenten",
+  "tijd": "30-45",
+  "personen": 2,
+  "moeite": "gemiddeld",
+  "werk": {
+    "snijwerk": "gemiddeld",
+    "pan": "weinig",
+    "afwas": "gemiddeld"
+  },
+  "favoriet": false,
+  "keuken": "Midden-Oosters",
+  "maaltijd": [
+    "lunch",
+    "diner"
+  ],
+  "dieet": "vega",
+  "bereiding": "oven",
+  "kleur": "wit",
+  "ingredienten": [
+    {
+      "groep": "Geroosterde groenten",
+      "items": [
+        {
+          "q": 200,
+          "u": "g",
+          "n": "wortel, dunne repen",
+          "s": "groente & fruit"
+        },
+        {
+          "q": 1,
+          "u": null,
+          "n": "rode paprika, repen",
+          "s": "groente & fruit"
+        },
+        {
+          "q": 1,
+          "u": null,
+          "n": "rode ui, parten",
+          "s": "groente & fruit"
+        },
+        {
+          "q": 1.5,
+          "u": "el",
+          "n": "olijfolie",
+          "s": "sauzen & olie",
+          "p": "olie"
+        }
+      ]
+    },
+    {
+      "groep": "Kruidenmix",
+      "items": [
+        {
+          "q": 1,
+          "u": "tl",
+          "n": "komijn",
+          "s": "kruiden & specerijen"
+        },
+        {
+          "q": 1,
+          "u": "tl",
+          "n": "paprikapoeder",
+          "s": "kruiden & specerijen"
+        },
+        {
+          "q": 0.5,
+          "u": "tl",
+          "n": "korianderpoeder",
+          "s": "kruiden & specerijen"
+        },
+        {
+          "q": 0.5,
+          "u": "tl",
+          "n": "knoflookpoeder",
+          "s": "kruiden & specerijen"
+        },
+        {
+          "q": 0.25,
+          "u": "tl",
+          "n": "kaneel",
+          "s": "kruiden & specerijen"
+        },
+        {
+          "q": null,
+          "u": null,
+          "n": "snuf chilivlokken",
+          "s": "kruiden & specerijen",
+          "p": "chilivlokken"
+        }
+      ]
+    },
+    {
+      "groep": "Falafel",
+      "items": [
+        {
+          "q": 200,
+          "u": "g",
+          "n": "falafel (kant-en-klaar, ca. 10 stuks)",
+          "s": "vlees, vis & vega"
+        }
+      ]
+    },
+    {
+      "groep": "Yoghurtsaus",
+      "items": [
+        {
+          "q": 100,
+          "u": "g",
+          "n": "Griekse yoghurt",
+          "s": "zuivel & eieren"
+        },
+        {
+          "q": 1,
+          "u": "el",
+          "n": "citroensap",
+          "s": "sauzen & olie"
+        },
+        {
+          "q": 0.5,
+          "u": "teentje",
+          "n": "knoflook, geraspt",
+          "s": "groente & fruit"
+        }
+      ]
+    },
+    {
+      "groep": "Wraps",
+      "items": [
+        {
+          "q": 4,
+          "u": null,
+          "n": "tortilla wraps",
+          "s": "brood & deeg"
+        },
+        {
+          "q": 100,
+          "u": "g",
+          "n": "hummus",
+          "s": "conserven & potten"
+        },
+        {
+          "q": 0.25,
+          "u": null,
+          "n": "komkommer, reepjes",
+          "s": "groente & fruit"
+        },
+        {
+          "q": 40,
+          "u": "g",
+          "n": "rucola",
+          "s": "groente & fruit"
+        }
+      ]
+    },
+    {
+      "groep": "Overig",
+      "items": [
+        {
+          "q": 0.5,
+          "u": "tl",
+          "n": "zout",
+          "s": "kruiden & specerijen"
+        },
+        {
+          "q": null,
+          "u": null,
+          "n": "peper en extra zout",
+          "s": "kruiden & specerijen",
+          "p": "peper"
+        }
+      ]
+    }
+  ],
+  "stappen": [
+    "Verwarm de oven voor op 200 °C (hete lucht).",
+    "Meng wortel, paprika en ui met de olie, kruidenmix en {½ tl} zout. Spreid uit op een bakplaat en rooster 10 min.",
+    "Schep de groenten om, leg de falafel erbij en rooster nog 15 min.",
+    "Roer intussen yoghurt, citroensap en knoflook tot een saus en breng op smaak met zout en peper.",
+    "Leg de wraps de laatste minuut in de oven.",
+    "Besmeer de wraps met hummus en beleg met rucola, komkommer, groenten en falafel. Druk de falafel iets plat, lepel de saus erover en rol dicht."
+  ],
+  "tips": [
+    "Snijd de wortel dunner dan de paprika, want wortel heeft langer nodig.",
+    "Leg de groenten niet op elkaar, anders stomen ze in plaats van roosteren.",
+    "Restjes groenten en falafel blijven 2 dagen goed in de koelkast."
+  ]
+}
