@@ -23,16 +23,17 @@
       "groep": "Vulling",
       "items": [
         {
-          "q": 150,
+          "q": 200,
           "u": "g",
           "n": "wortel (bospeen of winterpeen), dunne plakjes van ca. 3 mm",
           "s": "groente & fruit"
         },
         {
-          "q": 1,
+          "q": 2,
           "u": null,
-          "n": "rode paprika, repen",
-          "s": "groente & fruit"
+          "n": "rode paprika's, repen",
+          "s": "groente & fruit",
+          "p": "rode paprika"
         },
         {
           "q": 200,
@@ -108,8 +109,8 @@
     }
   ],
   "stappen": [
-    "Bak de wortel 5 min in de olie op middelhoog vuur, met het deksel erop. Schep af en toe om.",
-    "Voeg de paprika toe en bak 4 min zonder deksel.",
+    "Bak de wortel 5 min in de olie in een ruime pan op middelhoog vuur, met het deksel erop. Schep af en toe om.",
+    "Voeg de paprika toe en bak 6 min zonder deksel.",
     "Voeg de falafel toe en bak 6–8 min mee. Keer regelmatig.",
     "Strooi de kruidenmix en wat zout en peper erover en bak 1 min mee. Haal van het vuur en roer het citroensap erdoor.",
     "Besmeer de wraps met hummus en beleg met groenten en falafel. Druk de falafel iets plat en rol dicht."
