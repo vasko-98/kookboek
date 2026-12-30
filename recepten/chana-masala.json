@@ -1,0 +1,212 @@
+{
+  "id": "chana-masala",
+  "titel": "Chana masala met bloemkool, spinazie en tofu of paneer",
+  "tijd": "45-60",
+  "personen": 4,
+  "moeite": "gemiddeld",
+  "werk": {
+    "snijwerk": "gemiddeld",
+    "pan": "gemiddeld",
+    "afwas": "gemiddeld"
+  },
+  "favoriet": false,
+  "keuken": "Indiaas",
+  "maaltijd": [
+    "diner"
+  ],
+  "dieet": "vega",
+  "bereiding": "meerdere pannen",
+  "kleur": "mosterd",
+  "ingredienten": [
+    {
+      "groep": "Tofu",
+      "keuze": "Tofu of paneer",
+      "items": [
+        {
+          "q": 400,
+          "u": "g",
+          "n": "stevige tofu, blokjes van 2 cm",
+          "s": "vlees, vis & vega",
+          "p": "tofu"
+        }
+      ]
+    },
+    {
+      "groep": "Paneer",
+      "keuze": "Tofu of paneer",
+      "items": [
+        {
+          "q": 400,
+          "u": "g",
+          "n": "paneer, blokjes van 2 cm",
+          "s": "zuivel & eieren"
+        }
+      ]
+    },
+    {
+      "groep": "Basis",
+      "items": [
+        {
+          "q": 4,
+          "u": "el",
+          "n": "olie",
+          "s": "sauzen & olie"
+        },
+        {
+          "q": 2,
+          "u": null,
+          "n": "uien, fijngesneden",
+          "s": "groente & fruit",
+          "p": "ui"
+        },
+        {
+          "q": 4,
+          "u": "teentje",
+          "n": "knoflook, fijngehakt",
+          "s": "groente & fruit"
+        },
+        {
+          "q": 1,
+          "u": "el",
+          "n": "geraspte verse gember",
+          "s": "groente & fruit",
+          "p": "verse gember"
+        }
+      ]
+    },
+    {
+      "groep": "Specerijen",
+      "items": [
+        {
+          "q": 2,
+          "u": "tl",
+          "n": "komijnpoeder",
+          "s": "kruiden & specerijen"
+        },
+        {
+          "q": 2,
+          "u": "tl",
+          "n": "korianderpoeder",
+          "s": "kruiden & specerijen"
+        },
+        {
+          "q": 1,
+          "u": "tl",
+          "n": "kurkuma",
+          "s": "kruiden & specerijen"
+        },
+        {
+          "q": 0.5,
+          "u": "tl",
+          "n": "chilipoeder",
+          "s": "kruiden & specerijen"
+        }
+      ]
+    },
+    {
+      "groep": "Saus en groente",
+      "items": [
+        {
+          "q": 800,
+          "u": "g",
+          "n": "tomatenblokjes (blik)",
+          "s": "conserven & potten"
+        },
+        {
+          "q": 480,
+          "u": "g",
+          "n": "kikkererwten (uitgelekt)",
+          "s": "conserven & potten"
+        },
+        {
+          "q": 1,
+          "u": null,
+          "n": "kleine bloemkool, in kleine roosjes",
+          "s": "groente & fruit",
+          "p": "bloemkool"
+        },
+        {
+          "q": 250,
+          "u": "ml",
+          "n": "water",
+          "s": null
+        },
+        {
+          "q": 200,
+          "u": "g",
+          "n": "verse spinazie",
+          "s": "groente & fruit",
+          "p": "spinazie"
+        }
+      ]
+    },
+    {
+      "groep": "Afmaken",
+      "items": [
+        {
+          "q": 2,
+          "u": "tl",
+          "n": "garam masala",
+          "s": "kruiden & specerijen"
+        },
+        {
+          "q": 4,
+          "u": "tl",
+          "n": "citroensap",
+          "s": "sauzen & olie"
+        },
+        {
+          "q": 15,
+          "u": "g",
+          "n": "verse koriander",
+          "s": "groente & fruit",
+          "p": "koriander"
+        }
+      ]
+    },
+    {
+      "groep": "Serveren",
+      "items": [
+        {
+          "q": 300,
+          "u": "g",
+          "n": "basmatirijst",
+          "s": "pasta, rijst & granen"
+        },
+        {
+          "q": 400,
+          "u": "g",
+          "n": "skyr (optioneel)",
+          "s": "zuivel & eieren"
+        }
+      ]
+    },
+    {
+      "groep": "Overig",
+      "items": [
+        {
+          "q": null,
+          "u": null,
+          "n": "zout en peper",
+          "s": "kruiden & specerijen"
+        }
+      ]
+    }
+  ],
+  "stappen": [
+    "Dep de tofu of paneer droog. Bak de blokjes in een ruime pan in {1 el} olie goudbruin: tofu 8 min, paneer 4–5 min. Schep ze uit de pan.",
+    "Bak de uien in dezelfde pan in {3 el} olie goudbruin (10–12 min).",
+    "Bak de knoflook en gember 1 min mee. Voeg de specerijen toe en roer 30 seconden.",
+    "Voeg de tomatenblokjes toe en laat 8–10 min inkoken.",
+    "Voeg de kikkererwten, bloemkool, het water en een snuf zout toe. Laat met deksel 15–20 min pruttelen tot de bloemkool gaar is. Kook intussen de rijst.",
+    "Prak een deel van de kikkererwten in de pan, zo wordt de saus dikker.",
+    "Roer de spinazie er in delen door tot die geslonken is (2–3 min).",
+    "Roer de tofu of paneer, garam masala en het citroensap erdoor en warm 2 min mee. Breng op smaak, bestrooi met koriander en serveer met rijst en skyr."
+  ],
+  "tips": [
+    "Tofu is lichter, paneer is romiger en machtiger.",
+    "Paneer is vaak al wat zout, dus proef voor je extra zout toevoegt.",
+    "Schep de skyr er pas aan tafel op, in de hete pan kan die schiften.",
+    "Blijft 3 dagen goed in de koelkast. Bewaar de rijst apart, koel die snel terug en eet die binnen 1 dag op."
+  ]
+}

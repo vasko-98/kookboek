@@ -1,0 +1,133 @@
+{
+  "titel": "Chana masala with cauliflower, spinach and tofu or paneer",
+  "keuken": "Indian",
+  "ingredienten": [
+    {
+      "groep": "Tofu",
+      "keuze": "Tofu or paneer",
+      "items": [
+        {
+          "n": "firm tofu, 2 cm cubes",
+          "p": "tofu"
+        }
+      ]
+    },
+    {
+      "groep": "Paneer",
+      "keuze": "Tofu or paneer",
+      "items": [
+        {
+          "n": "paneer, 2 cm cubes"
+        }
+      ]
+    },
+    {
+      "groep": "Base",
+      "items": [
+        {
+          "n": "oil"
+        },
+        {
+          "n": "onions, finely chopped",
+          "p": "onion"
+        },
+        {
+          "n": "garlic, finely chopped"
+        },
+        {
+          "n": "grated fresh ginger",
+          "p": "fresh ginger"
+        }
+      ]
+    },
+    {
+      "groep": "Spices",
+      "items": [
+        {
+          "n": "ground cumin"
+        },
+        {
+          "n": "ground coriander"
+        },
+        {
+          "n": "turmeric"
+        },
+        {
+          "n": "chilli powder"
+        }
+      ]
+    },
+    {
+      "groep": "Sauce and vegetables",
+      "items": [
+        {
+          "n": "chopped tomatoes (tinned)"
+        },
+        {
+          "n": "chickpeas (drained)"
+        },
+        {
+          "n": "small cauliflower, in small florets",
+          "p": "cauliflower"
+        },
+        {
+          "n": "water"
+        },
+        {
+          "n": "fresh spinach",
+          "p": "spinach"
+        }
+      ]
+    },
+    {
+      "groep": "To finish",
+      "items": [
+        {
+          "n": "garam masala"
+        },
+        {
+          "n": "lemon juice"
+        },
+        {
+          "n": "fresh coriander",
+          "p": "coriander"
+        }
+      ]
+    },
+    {
+      "groep": "To serve",
+      "items": [
+        {
+          "n": "basmati rice"
+        },
+        {
+          "n": "skyr (optional)"
+        }
+      ]
+    },
+    {
+      "groep": "Other",
+      "items": [
+        {
+          "n": "salt and pepper"
+        }
+      ]
+    }
+  ],
+  "stappen": [
+    "Pat the tofu or paneer dry. Fry the cubes in a large pan in {1 tbsp} oil until golden brown: tofu 8 min, paneer 4–5 min. Remove from the pan.",
+    "Fry the onions in the same pan in {3 tbsp} oil until golden brown (10–12 min).",
+    "Add the garlic and ginger and fry for 1 min. Add the spices and stir for 30 seconds.",
+    "Add the chopped tomatoes and reduce for 8–10 min.",
+    "Add the chickpeas, cauliflower, water and a pinch of salt. Cover and simmer for 15–20 min until the cauliflower is tender. Meanwhile, cook the rice.",
+    "Mash some of the chickpeas in the pan to thicken the sauce.",
+    "Stir in the spinach in batches until wilted (2–3 min).",
+    "Stir in the tofu or paneer, garam masala and lemon juice and warm through for 2 min. Season to taste, sprinkle with coriander and serve with rice and skyr."
+  ],
+  "tips": [
+    "Tofu is lighter, paneer is creamier and richer.",
+    "Paneer is often a little salty already, so taste before adding extra salt.",
+    "Add the skyr at the table, as it can curdle in the hot pan.",
+    "Keeps for 3 days in the fridge. Store the rice separately, cool it quickly and eat it within 1 day."
+  ]
+}
